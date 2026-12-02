@@ -73,7 +73,7 @@ object DebloatEngine {
                 BloatAppModel(
                     packageName = app.packageName,
                     appName = pm.getApplicationLabel(app).toString(),
-                    isSystemApp = (app.flags and android.content.pm.ApplicationInfo.FLAG_SYSTEM) != 0,
+                    isSystemApp = (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0,
                     isEnabled = app.enabled,
                     icon = app.loadIcon(pm),
                     uadInfo = uadList[app.packageName] // Attach UAD data
