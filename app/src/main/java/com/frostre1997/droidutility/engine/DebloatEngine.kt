@@ -1,5 +1,11 @@
-package com.frostre1997.droidutility
+package com.frostre1997.droidutility.engine
 
+import android.content.Context
+import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
+import com.frostre1997.droidutility.ShizukuShellManager
+import com.frostre1997.droidutility.data.BloatAppModel
+import com.frostre1997.droidutility.data.UadRepository
 import android.util.Log
 
 data class DebloatResult(
